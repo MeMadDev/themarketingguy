@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Contact — The Marketing Guy</title>
+<meta name="description" content="Work with Aditya. Free help on the resources page; for paid consulting and partnerships, fill the form.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E1F45'/%3E%3Ctext x='50%25' y='52%25' dominant-baseline='middle' text-anchor='middle' fill='%23F75F1E' font-family='sans-serif' font-weight='700' font-size='16'%3Em%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="site">
+
+  <nav class="site-nav">
+    <a href="index.html" class="nav-logo">the<span>marketing</span>guy</a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="resources.html" class="nav-link">Resources</a>
+      <a href="learn.html" class="nav-link">Learn</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </div>
+    <a href="resources.html" class="nav-cta">Get free guide</a>
+    <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('navLinks').classList.toggle('open')"><i class="ti ti-menu-2"></i></button>
+  </nav>
+
+  <section class="s-contact-hero">
+    <h1 class="s-res-h">Work with Aditya</h1>
+    <p class="s-res-sub">If you're looking for free guides, start at /resources. If you want to discuss working together — you're in the right place.</p>
+    <div class="contact-intent">
+      <div class="ci-box">
+        <span class="ci-tag ci-free">Free help</span>
+        <div class="ci-title">Looking for free resources?</div>
+        <p class="ci-body">All 7 free PDFs — Meta Ads checklist, Google Ads checklist, agency guide and more — are on the resources page. No form needed.</p>
+        <a href="resources.html" class="ci-link">Go to /resources →</a>
+      </div>
+      <div class="ci-box" style="border-color:#0E1F45;">
+        <span class="ci-tag ci-paid">Paid / consulting</span>
+        <div class="ci-title">Looking to work together?</div>
+        <p class="ci-body">Fill the form below. Aditya personally reviews every inquiry. Response within 2–3 business days.</p>
+        <a href="#contactForm" class="ci-link" style="color:#0E1F45;">Fill the form ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="s-contact-form" id="contactForm">
+    <div class="cf-grid">
+      <div class="cf-left">
+        <h2 class="cf-h">Send a message</h2>
+        <form onsubmit="event.preventDefault();alert('Thanks! Aditya will get back to you within 2–3 business days.');">
+          <div class="form-group"><label class="form-label">Full name</label><input class="form-field" placeholder="Your name" required></div>
+          <div class="form-group"><label class="form-label">Email address</label><input class="form-field" type="email" placeholder="you@business.com" required></div>
+          <div class="form-group"><label class="form-label">Business type</label>
+            <select class="form-select">
+              <option>Select your business type</option>
+              <option>Local store / retail</option>
+              <option>Clinic / healthcare</option>
+              <option>D2C brand</option>
+              <option>Restaurant / F&amp;B</option>
+              <option>Agency</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label class="form-label">Monthly ad budget</label>
+            <select class="form-select">
+              <option>Select your current budget</option>
+              <option>₹0 — not running ads yet</option>
+              <option>₹5,000 – ₹20,000</option>
+              <option>₹20,000 – ₹1,00,000</option>
+              <option>₹1,00,000+</option>
+            </select>
+          </div>
+          <div class="form-group"><label class="form-label">What do you need help with?</label><textarea class="form-textarea" placeholder="Describe your situation..."></textarea></div>
+          <div class="form-group"><label class="form-label">How did you find Aditya?</label>
+            <select class="form-select">
+              <option>Instagram</option>
+              <option>YouTube</option>
+              <option>LinkedIn</option>
+              <option>Google search</option>
+              <option>Referral</option>
+            </select>
+          </div>
+          <button class="form-submit" type="submit">Send message →</button>
+        </form>
+      </div>
+      <div class="cf-right">
+        <div class="contact-info">
+          <div class="ci2-h">Direct channels</div>
+          <div class="ci2-row">
+            <div class="ci2-icon"><i class="ti ti-brand-instagram"></i></div>
+            <div><div class="ci2-label">Instagram (fastest)</div><div class="ci2-val">@themarketingguy</div></div>
+          </div>
+          <div class="ci2-row">
+            <div class="ci2-icon"><i class="ti ti-mail"></i></div>
+            <div><div class="ci2-label">Email</div><div class="ci2-val">aditya@themarketingguy.in</div></div>
+          </div>
+          <div class="ci2-row">
+            <div class="ci2-icon"><i class="ti ti-brand-linkedin"></i></div>
+            <div><div class="ci2-label">LinkedIn</div><div class="ci2-val">Aditya Khandelwal</div></div>
+          </div>
+          <div class="ci2-row">
+            <div class="ci2-icon"><i class="ti ti-map-pin"></i></div>
+            <div><div class="ci2-label">Based in</div><div class="ci2-val">Jaipur, Rajasthan</div></div>
+          </div>
+          <div class="response-note">
+            <i class="ti ti-clock" style="font-size:16px;flex-shrink:0;"></i>
+            <span>Aditya personally reads every message. Response within 2–3 business days. For the fastest reply, DM on Instagram.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="s-footer">
+    <div class="s-ft-grid">
+      <div>
+        <div class="s-ft-brand">the<span>marketing</span>guy</div>
+        <p class="s-ft-tag">Performance marketing education for Indian business owners.</p>
+        <div class="s-ft-socials">
+          <a class="s-ft-social" href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+          <a class="s-ft-social" href="#" aria-label="YouTube"><i class="ti ti-brand-youtube"></i></a>
+          <a class="s-ft-social" href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="s-ft-h">Pages</div>
+        <a class="s-ft-link" href="index.html">Home</a>
+        <a class="s-ft-link" href="resources.html">Resources</a>
+        <a class="s-ft-link" href="learn.html">Learn</a>
+        <a class="s-ft-link" href="about.html">About</a>
+        <a class="s-ft-link" href="blog.html">Blog</a>
+        <a class="s-ft-link" href="contact.html">Contact</a>
+      </div>
+      <div>
+        <div class="s-ft-h">Free guides</div>
+        <a class="s-ft-link" href="resources.html">Meta Ads checklist</a>
+        <a class="s-ft-link" href="resources.html">Google Ads checklist</a>
+      </div>
+      <div>
+        <div class="s-ft-h">Courses</div>
+        <a class="s-ft-link" href="learn.html">₹999 Masterclass</a>
+        <a class="s-ft-link" href="learn.html">View blueprints</a>
+      </div>
+    </div>
+    <div class="s-ft-bar">
+      <span>© 2025 Aditya Khandelwal. All rights reserved.</span>
+      <span>Privacy Policy · Terms of Use</span>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

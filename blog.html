@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Blog — The Marketing Guy</title>
+<meta name="description" content="Honest digital marketing for Indian business owners — Meta Ads breakdowns, Google Ads tutorials, and local SEO in plain language.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E1F45'/%3E%3Ctext x='50%25' y='52%25' dominant-baseline='middle' text-anchor='middle' fill='%23F75F1E' font-family='sans-serif' font-weight='700' font-size='16'%3Em%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="site">
+
+  <nav class="site-nav">
+    <a href="index.html" class="nav-logo">the<span>marketing</span>guy</a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="resources.html" class="nav-link">Resources</a>
+      <a href="learn.html" class="nav-link">Learn</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="blog.html" class="nav-link active">Blog</a>
+    </div>
+    <a href="resources.html" class="nav-cta">Get free guide</a>
+    <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('navLinks').classList.toggle('open')"><i class="ti ti-menu-2"></i></button>
+  </nav>
+
+  <section class="s-blog-hero">
+    <h1 class="s-res-h">Honest digital marketing for Indian business owners</h1>
+    <p class="s-res-sub">Practical guides, Meta Ads breakdowns, Google Ads tutorials, and local SEO — in plain language. New article every week.</p>
+    <input class="search-input" id="searchInput" placeholder="Search articles..." type="search">
+  </section>
+
+  <section class="blog-featured">
+    <h2 class="s-h2" style="margin-bottom:18px;">Latest</h2>
+    <div class="bf-card">
+      <div class="bf-img"><i class="ti ti-brand-meta" style="font-size:64px;color:#00C9A7;"></i></div>
+      <div class="bf-body">
+        <div class="bf-cat">Meta Ads</div>
+        <div class="bf-title">How to set up Meta Ads for a clinic in India — the complete 2025 guide</div>
+        <p class="bf-excerpt">From Meta Business Suite setup to WhatsApp lead ads to reading your dashboard — everything a clinic owner needs to run their own Meta Ads without an agency.</p>
+        <div class="bf-meta"><span>Aditya Khandelwal</span><span>·</span><span>Jan 15, 2025</span><span>·</span><span>12 min read</span></div>
+        <div class="bf-read">Read article →</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blog-grid-section">
+    <div class="blog-cats" id="blogCats">
+      <button class="pill on" data-filter="all">All</button>
+      <button class="pill" data-filter="Meta Ads">Meta Ads</button>
+      <button class="pill" data-filter="Google Ads">Google Ads</button>
+      <button class="pill" data-filter="Local SEO">Local SEO</button>
+      <button class="pill" data-filter="D2C">D2C</button>
+      <button class="pill" data-filter="Agency advice">Agency advice</button>
+    </div>
+    <div class="blog-grid" id="blogGrid">
+      <article class="blog-card" data-cat="Google Ads"><div class="bc-img"><i class="ti ti-brand-google" style="font-size:36px;color:#85B7EB;"></i></div><div class="bc-body"><div class="bc-cat">Google Ads</div><div class="bc-title">Google Ads for restaurants — local campaigns that actually work</div><div class="bc-meta">Jan 8 · 9 min read</div></div></article>
+      <article class="blog-card" data-cat="Local SEO"><div class="bc-img"><i class="ti ti-map-pin" style="font-size:36px;color:#9FE1CB;"></i></div><div class="bc-body"><div class="bc-cat">Local SEO</div><div class="bc-title">How to rank in "near me" searches — complete GBP optimisation guide</div><div class="bc-meta">Jan 2 · 11 min read</div></div></article>
+      <article class="blog-card" data-cat="D2C"><div class="bc-img"><i class="ti ti-package" style="font-size:36px;color:#F0997B;"></i></div><div class="bc-body"><div class="bc-cat">D2C</div><div class="bc-title">What is ROAS and how to improve it — a plain-language guide for D2C founders</div><div class="bc-meta">Dec 26 · 8 min read</div></div></article>
+      <article class="blog-card" data-cat="Meta Ads"><div class="bc-img"><i class="ti ti-brand-meta" style="font-size:36px;color:#AFA9EC;"></i></div><div class="bc-body"><div class="bc-cat">Meta Ads</div><div class="bc-title">Meta Pixel setup — step by step for non-technical business owners</div><div class="bc-meta">Dec 18 · 7 min read</div></div></article>
+      <article class="blog-card" data-cat="Agency advice"><div class="bc-img"><i class="ti ti-building" style="font-size:36px;color:#FAC775;"></i></div><div class="bc-body"><div class="bc-cat">Agency advice</div><div class="bc-title">5 signs your marketing agency is not performing — what to look for in reports</div><div class="bc-meta">Dec 12 · 6 min read</div></div></article>
+      <article class="blog-card" data-cat="Local SEO"><div class="bc-img"><i class="ti ti-device-mobile" style="font-size:36px;color:#5DCAA5;"></i></div><div class="bc-body"><div class="bc-cat">Digital setup</div><div class="bc-title">WhatsApp Business setup guide — for Indian small business owners in 2025</div><div class="bc-meta">Dec 5 · 8 min read</div></div></article>
+    </div>
+    <div class="load-more"><button class="load-more-btn">Load more articles</button></div>
+  </section>
+
+  <section class="s-cta-strip">
+    <div>
+      <div class="scta-text">Found this useful? Get the free Meta Ads checklist →</div>
+      <div class="scta-sub">Used by 200+ Indian business owners. Free, no spam.</div>
+    </div>
+    <form class="scta-form" onsubmit="event.preventDefault();alert('Thanks! Check your email.');">
+      <input type="email" placeholder="Email address" required>
+      <button class="btn-ora" type="submit" style="font-size:13px;">Get it free</button>
+    </form>
+  </section>
+
+  <footer class="s-footer">
+    <div class="s-ft-grid">
+      <div>
+        <div class="s-ft-brand">the<span>marketing</span>guy</div>
+        <p class="s-ft-tag">Performance marketing education for Indian business owners.</p>
+        <div class="s-ft-socials">
+          <a class="s-ft-social" href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+          <a class="s-ft-social" href="#" aria-label="YouTube"><i class="ti ti-brand-youtube"></i></a>
+          <a class="s-ft-social" href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="s-ft-h">Pages</div>
+        <a class="s-ft-link" href="index.html">Home</a>
+        <a class="s-ft-link" href="resources.html">Resources</a>
+        <a class="s-ft-link" href="learn.html">Learn</a>
+        <a class="s-ft-link" href="about.html">About</a>
+        <a class="s-ft-link" href="blog.html">Blog</a>
+        <a class="s-ft-link" href="contact.html">Contact</a>
+      </div>
+      <div>
+        <div class="s-ft-h">Free guides</div>
+        <a class="s-ft-link" href="resources.html">Meta Ads checklist</a>
+        <a class="s-ft-link" href="resources.html">Google Ads checklist</a>
+      </div>
+      <div>
+        <div class="s-ft-h">Courses</div>
+        <a class="s-ft-link" href="learn.html">₹999 Masterclass</a>
+        <a class="s-ft-link" href="learn.html">View blueprints</a>
+      </div>
+    </div>
+    <div class="s-ft-bar">
+      <span>© 2025 Aditya Khandelwal. All rights reserved.</span>
+      <span>Privacy Policy · Terms of Use</span>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+  const cards=()=>document.querySelectorAll('#blogGrid .blog-card');
+  document.querySelectorAll('#blogCats .pill').forEach(p=>{
+    p.addEventListener('click',()=>{
+      document.querySelectorAll('#blogCats .pill').forEach(x=>x.classList.remove('on'));
+      p.classList.add('on');
+      const f=p.dataset.filter;
+      cards().forEach(c=>{c.style.display=(f==='all'||c.dataset.cat===f)?'':'none';});
+    });
+  });
+  document.getElementById('searchInput').addEventListener('input',e=>{
+    const q=e.target.value.toLowerCase();
+    cards().forEach(c=>{
+      const txt=c.textContent.toLowerCase();
+      c.style.display=txt.includes(q)?'':'none';
+    });
+  });
+</script>
+</body>
+</html>
